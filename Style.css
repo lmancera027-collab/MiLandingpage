@@ -1,0 +1,274 @@
+/* Variables principales */
+:root {
+    --primary-color: #f4b6c2; /* Rosa pastel */
+    --secondary-color: #f7d6e0; /* Rosa más claro */
+    --accent-color: #ffffff; /* Blanco */
+    --text-color: #4a4a4a; /* Gris suave */
+    --highlight-color: #f08cae; /* Rosa intenso */
+}
+
+/* Reset básico */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+}
+
+/* Header */
+.header {
+    background: var(--primary-color);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    text-align: right;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.accordion-nav {
+    position: relative;
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.accordion-nav summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    background-color: var(--highlight-color);
+    color: var(--accent-color);
+    border-radius: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.accordion-nav summary::-webkit-details-marker {
+    display: none;
+}
+
+.accordion-nav[open] .nav-list {
+    display: flex;
+    position: absolute;
+    right: 0;
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    min-width: 150px;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.8rem;
+}
+
+.accordion-nav .nav-link {
+    color: var(--text-color);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.accordion-nav .nav-link:hover {
+    color: var(--highlight-color);
+}
+
+/* Secciones */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Perfil */
+.profile-section {
+    padding-top: 120px;
+    background: linear-gradient(to bottom, var(--secondary-color), var(--accent-color));
+}
+
+.profile-photo {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--primary-color);
+    margin-bottom: 1rem;
+    box-shadow: 0px 4px 12px rgba(240, 140, 174, 0.4);
+}
+
+.profile-name {
+    font-size: 2.5rem;
+    margin: 0.5rem 0;
+    color: var(--highlight-color);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.profile-summary {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #555;
+}
+
+/* Titulos de secciones */
+.section-title {
+    font-size: 2rem;
+    color: var(--highlight-color);
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+    font-weight: 700;
+}
+
+.section-title::after {
+    content: '♡';
+    display: block;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-top: 8px;
+}
+
+/* Tarjetas */
+.card {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    max-width: 700px;
+    text-align: left;
+}
+
+/* Listas */
+.list, .list-inline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.list li {
+    background-color: var(--accent-color);
+    border-left: 6px solid var(--primary-color);
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.list-inline li {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    margin: 0.3rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.skill-group {
+    text-align: center;
+}
+
+/* Linktree */
+.linktree-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.linktree-link {
+    background-color: var(--highlight-color);
+    color: var(--accent-color);
+    text-decoration: none;
+    padding: 1rem 2rem;
+    width: 250px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.linktree-link:hover {
+    transform: translateY(-3px);
+    background-color: var(--primary-color);
+}
+
+/* Contacto */
+.contact-section {
+    background: var(--secondary-color);
+    padding: 40px 20px;
+    border-radius: 15px;
+    margin: 30px auto;
+    max-width: 800px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.submit-button {
+    background-color: var(--highlight-color);
+    color: var(--accent-color);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-button:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .skills-container {
+        flex-direction: column;
+    }
+    .profile-photo {
+        width: 180px;
+        height: 180px;
+    }
+}
